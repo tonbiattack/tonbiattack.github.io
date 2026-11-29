@@ -479,6 +479,20 @@ export default function Home() {
           自分で作って公開しているサイト・アプリ・OSSの一覧です。アプリはここから直接ダウンロードできます。
         </p>
 
+        <section aria-labelledby="about-title">
+          <h2 id="about-title">プロフィール</h2>
+          <p className="section-desc">
+            ソフトウェアエンジニアの豊岡大知です。現在は株式会社リツアンSTCで、大手通信キャリアの店舗向け接客・契約参照システムの刷新に参画し、Nuxt
+            3／Vue／TypeScriptの画面からNestJSのBFF、Spring
+            BootのバックエンドAPIまで横断して担当しています。前職の株式会社セレス（子会社マーキュリーへ出向）では暗号資産取引所のバックエンドをGoで、株式会社KMCでは製造業向け基幹システムをJava／VB.NETで開発しました。
+          </p>
+          <p className="section-desc">
+            得意なのはデバッグと構造改善、そしてAIを前提にした開発です。OOM障害やバッチのデッドロック、ミドルウェアのバージョン差によるJPA挙動不一致など、コード・DB・ミドルウェアをまたぐ不具合調査を得意としています。開発ではCodexを主力にGitHub
+            CopilotとClaude
+            Codeを使い分け、指示書やSkillsにプロジェクト固有の知識を蓄積しながら実装を進めています。
+          </p>
+        </section>
+
         <section aria-labelledby="sites-title">
           <h2 id="sites-title">サイト</h2>
           <EntryList entries={SITES} />
@@ -609,8 +623,8 @@ export default function Home() {
         <section id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">仕事の依頼</h2>
           <p className="section-desc">
-            業務委託・転職のご相談を受け付けています。Java / Go /
-            TypeScriptを中心に、設計から実装・テストまで対応します。
+            業務委託・転職のご相談を受け付けています。TypeScript / Go /
+            Javaを中心に、UI・BFF・バックエンドの横断開発からAIを前提にした開発環境づくり、設計から実装・テストまで対応します。
           </p>
           <div className="download-row">
             <a className="download-main" href="mailto:teni213638395636@gmail.com">
@@ -623,6 +637,15 @@ export default function Home() {
               rel="noreferrer"
             >
               LinkedIn
+              <Arrow />
+            </a>
+            <a
+              className="download"
+              href="https://findy-code.io/me/career-skills"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Findy
               <Arrow />
             </a>
             <a
