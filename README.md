@@ -12,7 +12,9 @@
 | サイト          | AI Plan Radar、Free Model Radar、Type Rush、UI Rush、Type Duel、Query Rush、Local Memo Diff                       |
 | by Tests        | Go / Python / Java / TypeScript の実行可能ドキュメント教材                                                        |
 | アプリ          | Instant Mic、Pictobi、Device Warden、ZipSweep、ZipScope、Soundcore Switch、Game Audio Manager（ダウンロード付き） |
-| Chrome 拡張機能 | Arrow Button Mapper、GitHub Bulk Cloner                                                                           |
+| Chrome 拡張機能 | Arrow Button Mapper、GitHub Bulk Cloner、GitHub Repo Sorter                                                       |
+| OSS・開発ツール | DSH プラグイン、Balatro AI、link-watcher、Web State Inspector など                                                |
+| 仕事の依頼      | メール・LinkedIn・GitHub への連絡先                                                                               |
 | 書いたもの      | Zenn、Qiita、GitHub のリポジトリ                                                                                  |
 
 掲載するのは公開済みの成果物だけです。リンク先の稼働は公開時点で確認しています。
@@ -68,11 +70,11 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
 ## リンクの追加・修正
 
 掲載内容は `client/src/pages/Home.tsx` の配列だけで管理しています。サイトを追加するときは
-`SITES`、アプリは `APPS`、Chrome 拡張機能は `EXTENSIONS` に 1 件追加してください。
+`SITES`、アプリは `APPS`、Chrome 拡張機能は `EXTENSIONS`、OSS は `OSS` に 1 件追加してください。
 `by Tests` と `書いたもの` は `BY_TESTS` と `WRITING` に直接書いています。
 
 ```ts
-// SITES / EXTENSIONS の要素
+// SITES / EXTENSIONS / OSS の要素
 {
   name: "表示名",
   href: "https://example.com/",
@@ -94,6 +96,11 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
   ],
 }
 ```
+
+## 連絡先
+
+仕事の依頼用の連絡先は `Home.tsx` の `#contact` セクションに直接書いています。
+メールアドレスを変えるときは、同じファイル内のフッターの `mailto:` も合わせて更新してください。
 
 `downloads` のうち `primary: true` を付けた 1 件だけが塗りつぶしのボタンになります。
 入手経路が複数あるときは、いちばん勧めたいものを先頭に置いて `primary` を付けます。
