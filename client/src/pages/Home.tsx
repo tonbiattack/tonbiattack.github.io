@@ -156,7 +156,7 @@ const APPS: App[] = [
     name: "Device Warden",
     href: "https://github.com/tonbiattack/device-warden",
     icon: "/apps/device-warden-icon.png",
-    platform: "Windows",
+    platform: "Windows・Microsoft Store",
     description:
       "Android端末を人間と複数のAIエージェントで取り合わないよう調整する、タスクトレイ常駐のリース管理ツールです。誰がどの端末を確保しているかを一覧で判断できます。",
     screenshots: [
@@ -167,10 +167,15 @@ const APPS: App[] = [
     ],
     downloads: [
       {
+        label: "Microsoft Store で入手",
+        href: "https://apps.microsoft.com/detail/9P1HSTHZX5KH",
+        note: "自動更新",
+        primary: true,
+      },
+      {
         label: "EXE をダウンロード",
         href: "https://github.com/tonbiattack/device-warden/releases/download/v0.2.0/DeviceWarden.exe",
         note: "v0.2.0・22MB",
-        primary: true,
       },
       {
         label: "リリース一覧",
@@ -316,6 +321,80 @@ const EXTENSIONS: Extension[] = [
       "GitHubのリポジトリ一覧で欲しいものにチェックを付けると、その場でWindowsの指定フォルダへgit cloneする拡張機能です。Go製のネイティブホストで動作します。",
     screenshot: "/apps/github-bulk-cloner.jpg",
   },
+  {
+    name: "GitHub Repo Sorter",
+    href: "https://chromewebstore.google.com/detail/kdfckoloaojcpjpabbcjlbiekiafdmom",
+    icon: "/apps/github-repo-sorter-icon.png",
+    meta: "Chrome ウェブストア",
+    description:
+      "GitHubのプロフィール画面で、リポジトリ一覧を「最近の活動」順に並べ替える拡張機能です。作成・フォーク・プッシュを同じ活動として扱います。",
+  },
+];
+
+const OSS: Entry[] = [
+  {
+    name: "dsh-workspace-project-labels",
+    href: "https://github.com/tonbiattack/dsh-workspace-project-labels",
+    meta: "DeepSeek Harness プラグイン・MIT",
+    description:
+      "DeepSeek HarnessのWeb GUIで、セッションごとのプロジェクト名を色付きのチップで表示するプラグインです。サイドバーを1本の一覧にしていても、どの作業がどのプロジェクトのものか分かります。",
+  },
+  {
+    name: "Balatro AI",
+    href: "https://github.com/tonbiattack/balatro-ai",
+    meta: "Python・LLM エージェント",
+    description:
+      "LLMと数値ツールだけでBalatroをクリアするbotです。Black Deck / Gold Stakeを2つのシードで突破し、判断の全トレースを公開しています。",
+  },
+  {
+    name: "link-watcher",
+    href: "https://github.com/tonbiattack/link-watcher",
+    meta: "Python・GitHub Actions・MIT",
+    description:
+      "Webページのリンクを定期的に取得し、新しく増えたリンクだけをLINEに通知するツールです。GitHub Actionsの定期実行でもCLIでも動きます。",
+  },
+  {
+    name: "Web State Inspector",
+    href: "https://github.com/tonbiattack/web-state-inspector",
+    meta: "Chrome DevTools 拡張",
+    description:
+      "操作・状態変更・通信・例外をTimelineにまとめ、AIに渡せる形で書き出すChrome DevTools拡張です。収集した内容は外部に送信しません。",
+  },
+  {
+    name: "multi-drive-copy",
+    href: "https://github.com/tonbiattack/multi-drive-copy",
+    meta: "PowerShell・WinForms",
+    description:
+      "選んだファイルを複数ドライブの同じ相対パスへ一括コピーし、SHA-256が全ドライブで一致したコピー元だけをごみ箱へ移せるWindowsツールです。",
+  },
+  {
+    name: "recursive-unzip",
+    href: "https://github.com/tonbiattack/recursive-unzip",
+    meta: "Go・CLI",
+    description:
+      "Explorerで選んだZIPを、中に入っているZIPがなくなるまで再帰的に展開するGo製CLIです。元のZIPは既定では削除しません。",
+  },
+  {
+    name: "qr-source",
+    href: "https://github.com/tonbiattack/qr-source",
+    meta: "Node.js・CLI",
+    description:
+      "ネットワークを使わず、ファイルやディレクトリを複数のQRコード画像に変換し、写真や動画から復元するNode.js CLIです。",
+  },
+  {
+    name: "SQL探偵：ログの死角",
+    href: "https://github.com/tonbiattack/sql-detective",
+    meta: "Python・Web / CLI",
+    description:
+      "ランダム生成されたログDBから証拠をたどって犯人を1人告発する推理ゲームです。ブラウザ版に加えて、SQLを書いて解くCLI版があります。",
+  },
+  {
+    name: "ps-clipboard-history",
+    href: "https://github.com/tonbiattack/ps-clipboard-history",
+    meta: "PowerShell",
+    description:
+      "Windowsのテキスト・画像クリップボードをローカルに保存し、あとから選び直せるPowerShell製ツールです。外部通信をしません。",
+  },
 ];
 
 const WRITING = [
@@ -378,21 +457,26 @@ export default function Home() {
             <img src="/mark.png" alt="" width={26} height={26} />
             Tonbiattack
           </h1>
-          <a
-            className="header-link"
-            href="https://github.com/tonbiattack"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub
-            <Arrow />
-          </a>
+          <nav className="header-nav" aria-label="連絡先とリンク">
+            <a className="header-link" href="#contact">
+              仕事の依頼
+            </a>
+            <a
+              className="header-link"
+              href="https://github.com/tonbiattack"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+              <Arrow />
+            </a>
+          </nav>
         </div>
       </header>
 
       <main id="main-content">
         <p className="lead">
-          自分で作って公開しているサイトとアプリの一覧です。アプリはここから直接ダウンロードできます。
+          自分で作って公開しているサイト・アプリ・OSSの一覧です。アプリはここから直接ダウンロードできます。
         </p>
 
         <section aria-labelledby="sites-title">
@@ -514,6 +598,45 @@ export default function Home() {
           </ul>
         </section>
 
+        <section aria-labelledby="oss-title">
+          <h2 id="oss-title">OSS・開発ツール</h2>
+          <p className="section-desc">
+            日常的に使う小さなツールからAIエージェント向けの拡張まで、ソースコードごと公開しています。
+          </p>
+          <EntryList entries={OSS} />
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">仕事の依頼</h2>
+          <p className="section-desc">
+            業務委託・転職のご相談を受け付けています。Java / Go /
+            TypeScriptを中心に、設計から実装・テストまで対応します。
+          </p>
+          <div className="download-row">
+            <a className="download-main" href="mailto:teni213638395636@gmail.com">
+              メールを送る
+            </a>
+            <a
+              className="download"
+              href="https://www.linkedin.com/in/tonbiattack/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+              <Arrow />
+            </a>
+            <a
+              className="download"
+              href="https://github.com/tonbiattack"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+              <Arrow />
+            </a>
+          </div>
+        </section>
+
         <section aria-labelledby="writing-title">
           <h2 id="writing-title">書いたもの</h2>
           <ul className="link-row">
@@ -531,6 +654,9 @@ export default function Home() {
 
       <footer className="site-footer">
         <span>© 2026 Daichi Toyooka</span>
+        <span>
+          仕事の依頼は <a href="mailto:teni213638395636@gmail.com">メール</a> まで
+        </span>
         <span>
           ソースコードは{" "}
           <a
