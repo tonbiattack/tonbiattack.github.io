@@ -55,6 +55,13 @@ const SITES: Entry[] = [
       "絞り込み前後のテーブルを見て、どのWHEREでそうなったかを4択で当てるSQL認識ゲームです。1問5秒、60秒のタイムアタックで遊べます。",
   },
   {
+    name: "SQL探偵：ログの死角",
+    href: "https://tonbiattack.github.io/sql-detective/",
+    meta: "tonbiattack.github.io/sql-detective",
+    description:
+      "ランダム生成されたログDBから証拠をたどり、犯人を1人告発する推理ゲームです。ブラウザ版に加えて、SQLを書いて解くCLI版があります。",
+  },
+  {
     name: "Local Memo Diff",
     href: "https://tonbiattack.github.io/local-memo-diff/",
     meta: "tonbiattack.github.io/local-memo-diff",
@@ -340,6 +347,13 @@ const OSS: Entry[] = [
       "DeepSeek HarnessのWeb GUIで、セッションごとのプロジェクト名を色付きのチップで表示するプラグインです。サイドバーを1本の一覧にしていても、どの作業がどのプロジェクトのものか分かります。",
   },
   {
+    name: "github-fork-autopilot",
+    href: "https://github.com/tonbiattack/github-fork-autopilot",
+    meta: "Go・MIT",
+    description:
+      "フォークを検知し、リポジトリを読み取り専用で分析して日本語のIssueを作る常駐ツールです。既定はdry-runで、AIプロバイダーはOpenAI互換APIとローカルCLIを切り替えられます。",
+  },
+  {
     name: "Balatro AI",
     href: "https://github.com/tonbiattack/balatro-ai",
     meta: "Python・LLM エージェント",
@@ -374,26 +388,29 @@ const OSS: Entry[] = [
     description:
       "Explorerで選んだZIPを、中に入っているZIPがなくなるまで再帰的に展開するGo製CLIです。元のZIPは既定では削除しません。",
   },
+];
+
+const CONTRIBUTIONS: Entry[] = [
   {
-    name: "qr-source",
-    href: "https://github.com/tonbiattack/qr-source",
-    meta: "Node.js・CLI",
+    name: "dsh-auto-continue",
+    href: "https://github.com/HsiangNianian/dsh-auto-continue/pull/98",
+    meta: "HsiangNianian/dsh-auto-continue・マージ済み",
     description:
-      "ネットワークを使わず、ファイルやディレクトリを複数のQRコード画像に変換し、写真や動画から復元するNode.js CLIです。",
+      "自走ループがモデルの完了報告を無視して続く問題を修正しました。停止条件の判定を追加し、20ファイル・約470行の変更になっています。",
   },
   {
-    name: "SQL探偵：ログの死角",
-    href: "https://github.com/tonbiattack/sql-detective",
-    meta: "Python・Web / CLI",
+    name: "dsh-mobile",
+    href: "https://github.com/saya-ch/dsh-mobile/pull/477",
+    meta: "saya-ch/dsh-mobile・マージ済み",
     description:
-      "ランダム生成されたログDBから証拠をたどって犯人を1人告発する推理ゲームです。ブラウザ版に加えて、SQLを書いて解くCLI版があります。",
+      "1,000以上のスターが付くDSHのモバイル接続プラグインで、プラグイン・Androidアプリ・Windowsクライアントの日本語UI文言を整理しました。",
   },
   {
-    name: "ps-clipboard-history",
-    href: "https://github.com/tonbiattack/ps-clipboard-history",
-    meta: "PowerShell",
+    name: "muse-auto-approve",
+    href: "https://github.com/homieyangg/muse-auto-approve/pull/7",
+    meta: "homieyangg/muse-auto-approve・マージ済み",
     description:
-      "Windowsのテキスト・画像クリップボードをローカルに保存し、あとから選び直せるPowerShell製ツールです。外部通信をしません。",
+      "Museの承認カードを自動で許可するChrome拡張に、日本語UIと承認カードへの対応を追加しました。19ファイル・約950行の変更です。",
   },
 ];
 
@@ -618,6 +635,29 @@ export default function Home() {
             日常的に使う小さなツールからAIエージェント向けの拡張まで、ソースコードごと公開しています。
           </p>
           <EntryList entries={OSS} />
+        </section>
+
+        <section aria-labelledby="contributions-title">
+          <h2 id="contributions-title">OSSへのコントリビュート</h2>
+          <p className="section-desc">
+            他者のリポジトリにマージされた変更です。直近はDeepSeek
+            Harnessまわりのプラグインを中心に、不具合修正や日本語UIの改善を送っています。
+          </p>
+          <EntryList entries={CONTRIBUTIONS} />
+          <p className="section-foot">
+            ほかに
+            <a href="https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack">
+              barcia/garmin-mcp
+            </a>
+            と
+            <a href="https://github.com/Jensen-Yao/dsh-model-palette/pull/14">
+              Jensen-Yao/dsh-model-palette
+            </a>
+            にPRを提出しています（レビュー待ち）。
+            <a href="https://github.com/search?q=author%3Atonbiattack+is%3Apr+is%3Amerged&type=pullrequests">
+              GitHubでマージ済みのPRを見る
+            </a>
+          </p>
         </section>
 
         <section id="contact" aria-labelledby="contact-title">

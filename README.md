@@ -7,15 +7,16 @@
 
 ## 収録内容
 
-| セクション      | 内容                                                                                                              |
-| --------------- | ----------------------------------------------------------------------------------------------------------------- |
-| サイト          | AI Plan Radar、Free Model Radar、Type Rush、UI Rush、Type Duel、Query Rush、Local Memo Diff                       |
-| by Tests        | Go / Python / Java / TypeScript の実行可能ドキュメント教材                                                        |
-| アプリ          | Instant Mic、Pictobi、Device Warden、ZipSweep、ZipScope、Soundcore Switch、Game Audio Manager（ダウンロード付き） |
-| Chrome 拡張機能 | Arrow Button Mapper、GitHub Bulk Cloner、GitHub Repo Sorter                                                       |
-| OSS・開発ツール | DSH プラグイン、Balatro AI、link-watcher、Web State Inspector など                                                |
-| 仕事の依頼      | メール・LinkedIn・GitHub への連絡先                                                                               |
-| 書いたもの      | Zenn、Qiita、GitHub のリポジトリ                                                                                  |
+| セクション              | 内容                                                                                                              |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| サイト                  | AI Plan Radar、Free Model Radar、Type Rush、UI Rush、Type Duel、Query Rush、SQL探偵、Local Memo Diff              |
+| by Tests                | Go / Python / Java / TypeScript の実行可能ドキュメント教材                                                        |
+| アプリ                  | Instant Mic、Pictobi、Device Warden、ZipSweep、ZipScope、Soundcore Switch、Game Audio Manager（ダウンロード付き） |
+| Chrome 拡張機能         | Arrow Button Mapper、GitHub Bulk Cloner、GitHub Repo Sorter                                                       |
+| OSS・開発ツール         | DSH プラグイン、github-fork-autopilot、Balatro AI、link-watcher など                                              |
+| OSSへのコントリビュート | 他リポジトリにマージされた PR（DSH プラグインなど）                                                               |
+| 仕事の依頼              | メール・LinkedIn・Findy・GitHub への連絡先                                                                        |
+| 書いたもの              | Zenn、Qiita、GitHub のリポジトリ                                                                                  |
 
 掲載するのは公開済みの成果物だけです。リンク先の稼働は公開時点で確認しています。
 ただし、自分で見て「これは微妙だ」と判断したものは、公開済みでも載せません。

@@ -190,6 +190,24 @@ h2 {
   line-height: 1.85;
 }
 
+.section-foot {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.9;
+}
+
+.section-foot a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 2px;
+}
+
+.section-foot a:hover {
+  text-decoration-color: currentColor;
+}
+
 /* Entries */
 
 .entry-list {
