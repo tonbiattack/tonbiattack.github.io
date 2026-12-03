@@ -62,6 +62,13 @@ const SITES: Entry[] = [
       "ランダム生成されたログDBから証拠をたどり、犯人を1人告発する推理ゲームです。ブラウザ版に加えて、SQLを書いて解くCLI版があります。",
   },
   {
+    name: "Brutal Filter",
+    href: "https://tonbiattack.github.io/brutal-filter/",
+    meta: "tonbiattack.github.io/brutal-filter",
+    description:
+      "希望条件に当てはまる人が日本に何人いるかを、公的統計から推計するWebアプリです。条件を動かしながら規模感を確かめられます。",
+  },
+  {
     name: "Local Memo Diff",
     href: "https://tonbiattack.github.io/local-memo-diff/",
     meta: "tonbiattack.github.io/local-memo-diff",
@@ -155,6 +162,32 @@ const APPS: App[] = [
       {
         label: "リリース一覧",
         href: "https://github.com/tonbiattack/fastest-picture-viewer/releases",
+        note: "過去のバージョン",
+      },
+    ],
+  },
+  {
+    name: "Muse Auto Approve",
+    href: "https://github.com/tonbiattack/muse-auto-approve-android",
+    platform: "Android",
+    description:
+      "Muse（muse.ai）の承認カードを、許可した低リスクの操作だけ自動で承認する非公式Androidクライアントです。信頼していない相手は自動で押さず、まとめて確認できます。",
+    screenshots: [
+      {
+        src: "/apps/muse-auto-approve-android.png",
+        alt: "notion.soへのアクセスを許可するか尋ねる承認カードと、今回だけ・常に許可のボタン",
+      },
+    ],
+    downloads: [
+      {
+        label: "APK をダウンロード",
+        href: "https://github.com/tonbiattack/muse-auto-approve-android/releases/download/v0.1.1/muse-auto-approve-v0.1.1.apk",
+        note: "v0.1.1・1.5MB",
+        primary: true,
+      },
+      {
+        label: "リリース一覧",
+        href: "https://github.com/tonbiattack/muse-auto-approve-android/releases",
         note: "過去のバージョン",
       },
     ],
@@ -387,6 +420,20 @@ const OSS: Entry[] = [
     meta: "Go・CLI",
     description:
       "Explorerで選んだZIPを、中に入っているZIPがなくなるまで再帰的に展開するGo製CLIです。元のZIPは既定では削除しません。",
+  },
+  {
+    name: "site-scout",
+    href: "https://github.com/tonbiattack/site-scout",
+    meta: "Go・MIT",
+    description:
+      "地域・業種・キーワードからWebサイトの候補を集めて診断し、改善余地を一覧で確認するローカルツールです。有料APIも外部AIも使わず、データは手元のSQLiteにだけ保存します。",
+  },
+  {
+    name: "github-fork-issue",
+    href: "https://github.com/tonbiattack/github-fork-issue",
+    meta: "Chrome 拡張・MIT",
+    description:
+      "GitHubのリポジトリを全ブランチごとフォークし、Issuesを有効化して、保存したフォルダへ1クリックでcloneするChrome拡張です。ネイティブメッセージングでgitを呼び出します。",
   },
 ];
 
