@@ -69,6 +69,27 @@ const SITES: Entry[] = [
       "希望条件に当てはまる人が日本に何人いるかを、公的統計から推計するWebアプリです。条件を動かしながら規模感を確かめられます。",
   },
   {
+    name: "応用アルゴリズム図鑑",
+    href: "https://tonbiattack.github.io/algo-patterns/",
+    meta: "tonbiattack.github.io/algo-patterns",
+    description:
+      "アルゴリズムの解法パターンを、入力→比較→更新→出力の流れで一手ずつ追える学習サイトです。実行トレースがコードの行と同期して再生され、ログイン不要でブラウザ内だけで動きます。",
+  },
+  {
+    name: "Security Visualizer",
+    href: "https://tonbiattack.github.io/security-visualizer/",
+    meta: "tonbiattack.github.io/security-visualizer",
+    description:
+      "Webセキュリティの仕組みを、図解と模擬操作で確かめる教材サイトです。対策前と対策後を同じ条件で切り替えられ、21本の教材と23件のCWE付き逆引きを収録しています。",
+  },
+  {
+    name: "Pace Vision",
+    href: "https://tonbiattack.github.io/pace-vision/",
+    meta: "tonbiattack.github.io/pace-vision",
+    description:
+      "目標ペースで走ると景色がどれくらいの速さで流れるかを、一人称視点の3Dで確かめるランニング用シミュレータです。3:00〜10:00/kmを1秒単位で設定でき、GPXを読み込めば実際のタイムと500mごとに比較できます。",
+  },
+  {
     name: "Local Memo Diff",
     href: "https://tonbiattack.github.io/local-memo-diff/",
     meta: "tonbiattack.github.io/local-memo-diff",
@@ -155,8 +176,8 @@ const APPS: App[] = [
     downloads: [
       {
         label: "APK をダウンロード",
-        href: "https://github.com/tonbiattack/fastest-picture-viewer/releases/download/v0.4.0/Pictobi-0.4.0.apk",
-        note: "v0.4.0・4.3MB",
+        href: "https://github.com/tonbiattack/fastest-picture-viewer/releases/download/v0.7.0/Pictobi-0.7.0.apk",
+        note: "v0.7.0・4.5MB",
         primary: true,
       },
       {
@@ -181,8 +202,8 @@ const APPS: App[] = [
     downloads: [
       {
         label: "APK をダウンロード",
-        href: "https://github.com/tonbiattack/muse-auto-approve-android/releases/download/v0.1.1/muse-auto-approve-v0.1.1.apk",
-        note: "v0.1.1・1.5MB",
+        href: "https://github.com/tonbiattack/muse-auto-approve-android/releases/download/v0.1.3/muse-auto-approve-v0.1.3.apk",
+        note: "v0.1.3・1.5MB",
         primary: true,
       },
       {
@@ -278,8 +299,8 @@ const APPS: App[] = [
       },
       {
         label: "ZIP をダウンロード",
-        href: "https://github.com/tonbiattack/zip-scope/releases/download/v0.1.0/ZipScope-0.1.0-windows-amd64.zip",
-        note: "v0.1.0・6.7MB",
+        href: "https://github.com/tonbiattack/zip-scope/releases/download/v0.2.0/ZipScope-0.2.0-windows-amd64.zip",
+        note: "v0.2.0・8.9MB",
       },
       {
         label: "リリース一覧",
@@ -299,8 +320,8 @@ const APPS: App[] = [
     downloads: [
       {
         label: "APK をダウンロード",
-        href: "https://github.com/tonbiattack/soundcore-switch/releases/download/v0.1.1/app-debug.apk",
-        note: "v0.1.1・12MB",
+        href: "https://github.com/tonbiattack/soundcore-switch/releases/download/v0.1.2/app-debug.apk",
+        note: "v0.1.2・12MB",
         primary: true,
       },
       {
@@ -315,13 +336,13 @@ const APPS: App[] = [
     href: "https://github.com/tonbiattack/game-audio-manager",
     platform: "Windows",
     description:
-      "アプリ・ゲームごとに音声の出力先とミュートを切り替えるPowerShellツールです。GUIから選ぶ方法と、コマンドで指定する方法の両方を用意しています。",
+      "アプリ・ゲームごとに音声の出力先とミュートを切り替える常駐アプリです。登録したアプリはトレイ常駐のまま出力先を自動で維持し、設定はWindowsの音声ポリシーAPIを使って追加ツールなしで行います。",
     screenshots: [],
     downloads: [
       {
         label: "ZIP をダウンロード",
-        href: "https://github.com/tonbiattack/game-audio-manager/releases/download/v1.0.0/game-audio-manager-v1.0.0.zip",
-        note: "v1.0.0・123KB",
+        href: "https://github.com/tonbiattack/game-audio-manager/releases/download/v2.0.0/game-audio-manager-2.0.0-win-x64.zip",
+        note: "v2.0.0・73MB",
         primary: true,
       },
       {
