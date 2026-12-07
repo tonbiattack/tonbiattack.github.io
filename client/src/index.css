@@ -214,36 +214,33 @@ h2 {
   border-top: 1px solid var(--rule);
 }
 
-.entry-list li {
+.entry {
+  padding: 1.15rem 0 1.35rem;
   border-bottom: 1px solid var(--rule);
 }
 
-.entry {
-  display: block;
+.entry-link {
+  display: flex;
+  gap: 0.85rem;
   margin-inline: -0.6rem;
-  padding: 1.15rem 0.6rem 1.2rem;
+  padding: 0.15rem 0.6rem 0.25rem;
   transition: background-color 0.15s ease;
 }
 
-.entry:hover {
+.entry-link:hover {
   background: rgba(12, 94, 104, 0.045);
 }
 
-.entry:hover .entry-name {
+.entry-link:hover .entry-name {
   color: var(--link);
-}
-
-.entry-with-icon {
-  display: flex;
-  gap: 0.85rem;
 }
 
 .entry-icon {
   flex: none;
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   margin-top: 0.2rem;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .entry-text {
@@ -279,19 +276,131 @@ h2 {
   line-height: 1.8;
 }
 
-.entry-shot {
-  margin-top: 0.9rem;
-  width: auto;
-  height: 16rem;
-  max-width: 100%;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  background: #efede6;
-  object-fit: cover;
-  object-position: top;
+/* Sites */
+
+.site-list {
+  border-top: 1px solid var(--rule);
 }
 
-/* Android apps */
+.site {
+  padding: 1.5rem 0 1.6rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-link {
+  display: block;
+  margin-inline: -0.6rem;
+  padding: 0.15rem 0.6rem 0.25rem;
+  transition: background-color 0.15s ease;
+}
+
+.site-link:hover {
+  background: rgba(12, 94, 104, 0.045);
+}
+
+.site-link:hover .site-name {
+  color: var(--link);
+}
+
+.site-name {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition: color 0.15s ease;
+}
+
+.site-meta {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
+  word-break: break-word;
+}
+
+.site-desc {
+  display: block;
+  max-width: 38rem;
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+
+/* Captures
+   A rail keeps the pictures on one baseline: every frame is the same height and
+   the picture keeps its own aspect ratio, so a portrait phone shot and a
+   landscape window line up without being stretched, cropped or letterboxed. The
+   row wraps instead of scrolling sideways, so no capture is hidden off-screen.
+   The caption names the screen. */
+
+.shots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.shot {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.shot-frame {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: #f0eee7;
+}
+
+/* max-height plus max-width fits the capture inside the column without cropping */
+.shot-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 15rem;
+}
+
+.shot figcaption {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.6875rem;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+.shots-wide .shot-frame img {
+  max-height: 15rem;
+}
+
+.shots-phone .shot-frame img {
+  max-height: 17.5rem;
+}
+
+.shot-wide {
+  margin: 1rem 0 0;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f0eee7;
+}
+
+.shot-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Android and desktop apps */
 
 .app-list {
   border-top: 1px solid var(--rule);
@@ -309,28 +418,28 @@ h2 {
   gap: 0.55rem 0.6rem;
 }
 
+.app-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  transition: color 0.15s ease;
+}
+
+.app-title:hover {
+  color: var(--link);
+}
+
 .app-icon {
-  width: 28px;
-  height: 28px;
-  border-radius: 6px;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
 }
 
 .app-name {
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
   font-size: 1.125rem;
   font-weight: 500;
-}
-
-.app-name a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-.app-name a:hover {
-  color: var(--link);
+  letter-spacing: -0.01em;
 }
 
 .app-platform {
@@ -349,24 +458,64 @@ h2 {
   line-height: 1.8;
 }
 
-.app-shots {
-  display: flex;
-  gap: 0.65rem;
-  margin-top: 1.1rem;
-  overflow-x: auto;
-  padding-bottom: 0.25rem;
+.app-frame {
+  margin-top: 0.9rem;
 }
 
-.app-shot {
-  flex: none;
-  width: auto;
-  height: 14rem;
-  max-width: none;
+.app-frame-split .shot-wide {
+  margin-top: 0;
+}
+
+.app-frame-split .shots {
+  margin-top: 0.9rem;
+}
+
+/* by Tests: four editions of the same book, so they read as one set */
+
+.test-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1rem;
+}
+
+.test-link {
+  display: block;
+}
+
+.test-link .shot-frame {
+  display: block;
+  aspect-ratio: 1000 / 703;
+  overflow: hidden;
   border: 1px solid var(--rule);
-  border-radius: 4px;
-  background: #efede6;
+  border-radius: 5px;
+  background: #10161c;
+}
+
+.test-link .shot-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: top left;
+  transition: transform 0.25s ease;
+}
+
+.test-link:hover .shot-frame img {
+  transform: scale(1.02);
+}
+
+.test-name {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.55rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.test-link:hover .test-name {
+  color: var(--link);
 }
 
 /* Downloads */
@@ -524,21 +673,34 @@ h2 {
     padding-top: 2.5rem;
   }
 
-  .entry {
+  .site-link,
+  .entry-link {
     margin-inline: -0.35rem;
     padding-inline: 0.35rem;
   }
 
-  .entry-with-icon {
+  .entry-link {
     gap: 0.7rem;
   }
 
-  .entry-desc {
+  .entry-desc,
+  .site-desc,
+  .app-desc {
     font-size: 0.875rem;
   }
 
-  .app-shot {
-    height: 11.5rem;
+  .shot-frame img,
+  .shots-wide .shot-frame img {
+    max-height: 12rem;
+  }
+
+  .shots-phone .shot-frame img {
+    max-height: 14.5rem;
+  }
+
+  .test-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
   }
 }
 
