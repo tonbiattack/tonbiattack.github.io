@@ -25,3 +25,6 @@ Desktop.ini
 *.log
 npm-debug.log*
 pnpm-debug.log*
+
+# Agent scratch space
+.agent-tmp/
