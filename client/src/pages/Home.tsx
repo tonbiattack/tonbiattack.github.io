@@ -17,6 +17,7 @@ type Entry = {
   description: string;
   icon?: string;
   shots?: Shot[];
+  downloads?: Download[];
 };
 
 const BY_TESTS: { label: string; href: string; shot: Shot }[] = [
@@ -488,7 +489,7 @@ const APPS: App[] = [
     name: "Game Audio Manager",
     href: "https://github.com/tonbiattack/game-audio-manager",
     icon: "/apps/game-audio-manager-icon.png",
-    platform: "Windows",
+    platform: "Windows・Microsoft Store",
     description:
       "アプリ・ゲームごとに音声の出力先とミュートを切り替える常駐アプリです。登録したアプリはトレイ常駐のまま出力先を自動で維持し、設定はWindowsの音声ポリシーAPIを使って追加ツールなしで行います。",
     wide: {
@@ -498,14 +499,45 @@ const APPS: App[] = [
     tall: [],
     downloads: [
       {
+        label: "Microsoft Store で入手",
+        href: "https://apps.microsoft.com/detail/9msz7691jxvm",
+        note: "自動更新",
+        primary: true,
+      },
+      {
         label: "ZIP をダウンロード",
         href: "https://github.com/tonbiattack/game-audio-manager/releases/download/v2.0.0/game-audio-manager-2.0.0-win-x64.zip",
         note: "v2.0.0・73MB",
-        primary: true,
       },
       {
         label: "リリース一覧",
         href: "https://github.com/tonbiattack/game-audio-manager/releases",
+        note: "過去のバージョン",
+      },
+    ],
+  },
+  {
+    name: "Commit Village",
+    href: "https://github.com/tonbiattack/commit-village",
+    icon: "/apps/commit-village-icon.png",
+    platform: "Windows",
+    description:
+      "GitHubのコミットやPR、Issue、リリースがゴールドになり、デスクトップ下端の村に家や風車、噴水が増えていく常駐アプリです。細いストリップなので、作業の邪魔になりません。",
+    wide: {
+      src: "/apps/commit-village.jpg",
+      alt: "ピクセルアートの村が並ぶCommit Villageのストリップ",
+    },
+    tall: [],
+    downloads: [
+      {
+        label: "インストーラーをダウンロード",
+        href: "https://github.com/tonbiattack/commit-village/releases/download/v0.1.0/Commit.Village_0.1.0_x64-setup.exe",
+        note: "v0.1.0・1.8MB",
+        primary: true,
+      },
+      {
+        label: "リリース一覧",
+        href: "https://github.com/tonbiattack/commit-village/releases",
         note: "過去のバージョン",
       },
     ],
@@ -650,7 +682,8 @@ const OSS: Entry[] = [
   {
     name: "multi-drive-copy",
     href: "https://github.com/tonbiattack/multi-drive-copy",
-    meta: "Rust・Windows",
+    icon: "/apps/driveflow-icon.png",
+    meta: "Rust・Windows・Microsoft Store",
     description:
       "選んだファイルを複数ドライブの同じ相対パスへ一括コピーし、SHA-256が全ドライブで一致したコピー元だけをごみ箱へ移せるWindowsツールです。",
     shots: [
@@ -663,6 +696,24 @@ const OSS: Entry[] = [
         src: "/apps/multi-drive-copy-result.jpg",
         alt: "ドライブごとのコピー結果と照合結果の一覧",
         cap: "結果",
+      },
+    ],
+    downloads: [
+      {
+        label: "Microsoft Store で入手",
+        href: "https://apps.microsoft.com/detail/9mtxt2dwfqss",
+        note: "自動更新",
+        primary: true,
+      },
+      {
+        label: "EXE をダウンロード",
+        href: "https://github.com/tonbiattack/multi-drive-copy/releases/download/v2.8.0/mdcw.exe",
+        note: "v2.8.0・4.3MB",
+      },
+      {
+        label: "リリース一覧",
+        href: "https://github.com/tonbiattack/multi-drive-copy/releases",
+        note: "過去のバージョン",
       },
     ],
   },
@@ -833,6 +884,23 @@ function EntryList({ entries }: { entries: Entry[] }) {
             </span>
           </a>
           <Shots shots={entry.shots} />
+          {entry.downloads?.length ? (
+            <ul className="download-row">
+              {entry.downloads.map((dl) => (
+                <li key={dl.href}>
+                  <a
+                    className={dl.primary ? "download-main" : "download"}
+                    href={dl.href}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>{dl.label}</span>
+                    <span className="download-note">{dl.note}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </li>
       ))}
     </ul>
