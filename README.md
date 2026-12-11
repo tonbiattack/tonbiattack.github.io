@@ -79,6 +79,10 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
 追加してよいかの判断は [`docs/portfolio-scope.md`](docs/portfolio-scope.md) を見てください。
 「載せないと決めたもの」が載っているので、そこにあるものを再度追加しないでください。
 
+掲載している Web アプリは、そのアプリ自身からポータルへ戻れる導線リンク
+（「他のアプリを見る」）を持つ決まりです。追加・変更のルールと対象リポジトリの一覧は
+[`AGENTS.md`](AGENTS.md) にまとめています。
+
 ```ts
 // SITES / EXTENSIONS / OSS の要素
 {
