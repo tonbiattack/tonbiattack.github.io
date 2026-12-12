@@ -8,6 +8,8 @@
  * exists.
  */
 
+import { DemoVideo, type Demo } from "@/components/DemoVideo";
+
 type Shot = { src: string; alt: string; cap?: string };
 
 type Entry = {
@@ -18,6 +20,7 @@ type Entry = {
   icon?: string;
   shots?: Shot[];
   downloads?: Download[];
+  demo?: Demo;
 };
 
 const BY_TESTS: { label: string; href: string; shot: Shot }[] = [
@@ -62,6 +65,13 @@ const SITES: Entry[] = [
     meta: "tonbiattack.github.io/type-rush",
     description:
       "ひらがなの短文を5問入力し、クリアまでの時間を計るタイピングゲームです。記録はブラウザに保存されます。",
+    demo: {
+      src: "/demos/type-rush.mp4",
+      poster: "/demos/type-rush.jpg",
+      width: 960,
+      height: 600,
+      label: "お題を入力して判定するまで",
+    },
     shots: [
       {
         src: "/apps/type-rush.jpg",
@@ -75,6 +85,13 @@ const SITES: Entry[] = [
     meta: "tonbiattack.github.io/ui-rush",
     description:
       "操作できるデモを見て、UIコンポーネントの名前を4択で答えるクイズです。用語50語とキーボード操作10問を収録しています。",
+    demo: {
+      src: "/demos/ui-rush.mp4",
+      poster: "/demos/ui-rush.jpg",
+      width: 960,
+      height: 600,
+      label: "デモを見て4択に答えるまで",
+    },
     shots: [
       {
         src: "/apps/ui-rush-home.jpg",
@@ -128,6 +145,13 @@ const SITES: Entry[] = [
     meta: "tonbiattack.github.io/query-rush",
     description:
       "絞り込み前後のテーブルを見て、どのWHEREでそうなったかを4択で当てるSQL認識ゲームです。1問5秒、60秒のタイムアタックで遊べます。",
+    demo: {
+      src: "/demos/query-rush.mp4",
+      poster: "/demos/query-rush.jpg",
+      width: 960,
+      height: 600,
+      label: "絞り込み前後の表から WHERE を選ぶまで",
+    },
     shots: [
       {
         src: "/apps/query-rush.jpg",
@@ -184,6 +208,13 @@ const SITES: Entry[] = [
     meta: "tonbiattack.github.io/security-visualizer",
     description:
       "Webセキュリティの仕組みを、図解と模擬操作で確かめる教材サイトです。対策前と対策後を同じ条件で切り替えられ、21本の教材と23件のCWE付き逆引きを収録しています。",
+    demo: {
+      src: "/demos/security-visualizer.mp4",
+      poster: "/demos/security-visualizer.jpg",
+      width: 960,
+      height: 600,
+      label: "XSS の入力を試して出力の変化を見るまで",
+    },
     shots: [
       {
         src: "/apps/security-visualizer-home.jpg",
@@ -852,6 +883,7 @@ function SiteList({ entries }: { entries: Entry[] }) {
             <span className="site-meta">{entry.meta}</span>
             <span className="site-desc">{entry.description}</span>
           </a>
+          <DemoVideo demo={entry.demo} />
           <Shots shots={entry.shots} />
         </li>
       ))}
@@ -883,6 +915,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
               <span className="entry-desc">{entry.description}</span>
             </span>
           </a>
+          <DemoVideo demo={entry.demo} />
           <Shots shots={entry.shots} />
           {entry.downloads?.length ? (
             <ul className="download-row">

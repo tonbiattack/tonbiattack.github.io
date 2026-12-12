@@ -28,3 +28,6 @@ pnpm-debug.log*
 
 # Agent scratch space
 .agent-tmp/
+
+# Raw demo recordings (the encoded clips in client/public/demos are committed)
+.demos-raw/
