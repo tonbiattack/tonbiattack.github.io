@@ -64,11 +64,13 @@ pnpm dev          # http://localhost:3000
 | `pnpm build`   | 本番ビルド（`dist/public` に出力） |
 | `pnpm preview` | ビルド結果をローカルで確認         |
 | `pnpm check`   | TypeScript の型検査                |
+| `pnpm test`    | ユニットテスト（Vitest）           |
 | `pnpm format`  | Prettier で整形                    |
+| `pnpm demos`   | 操作デモを撮影して変換             |
 
 主な技術は React 19、TypeScript、Vite です。ルーターやUIライブラリは使わず、1 ページ分の
 CSS だけで組んでいます。`main` へのプッシュと Pull Request では CI（`.github/workflows/ci.yml`）
-が型検査・フォーマット検査・ビルドを実行します。
+が型検査・テスト・フォーマット検査・ビルドを実行します。
 
 ## リンクの追加・修正
 
@@ -90,6 +92,14 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
   href: "https://example.com/",
   meta: "補足（ドメインや公開先）",
   description: "何ができるものかを 1〜2 文で。",
+  demo: {
+    // 省略可。docs の「操作デモ動画」を見て追加する
+    src: "/demos/name.mp4",
+    poster: "/demos/name.jpg",
+    width: 960,
+    height: 600,
+    label: "何をしているところか（説明文）",
+  },
 }
 
 // APPS の要素（アイコンとスクリーンショットは client/public/apps/ に置く）
@@ -106,6 +116,40 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
   ],
 }
 ```
+
+## 操作デモ動画
+
+掲載しているサイトには、10〜16 秒の操作デモをカードに添えられます。動画はビルド済みの
+公開ページを実際のブラウザで操作して撮り、MP4 に変換して `client/public/demos/` に置きます。
+
+- PC ではマウスを重ねると無音で再生し、離すと止まります。モバイルでは再生ボタンで再生します。
+- 画面外にスクロールすると止まり、`prefers-reduced-motion` が有効な環境では自動再生しません。
+- ボタンはキーボードで操作でき、再生・一時停止と読み上げが一致します。
+- 動画の無いサイトは今までどおりスクリーンショットだけを表示します。
+
+### 撮って追加する
+
+`scripts/demo-scenarios.mjs` に、そのアプリを操作する手順を 1 件足します。画面の文言や
+ID で要素を選び、結果の画面で少し止めてから終わるようにします。
+
+```sh
+pnpm demos:capture   # .demos-raw/<slug>.webm に録画
+pnpm demos:encode    # client/public/demos/<slug>.mp4 と <slug>.jpg を作る
+pnpm demos           # 上をまとめて実行
+```
+
+FFmpeg と ffprobe が PATH に必要です。ブラウザは Playwright の Chromium を
+`%LOCALAPPDATA%\ms-playwright` から探し、見つからなければ `DEMO_CHROME` で実行ファイルを
+指定します。撮影は 1280×880 で行い、変換時に 960×600 に切り出します。
+
+`Home.tsx` の要素に `demo` を足すとカードに表示されます。1 本 1〜3MB を目安にし、超える
+場合はシナリオを短くするか `scripts/encode-demos.mjs` の `crf` を上げてください。
+
+### 自動で撮れないアプリ
+
+デスクトップアプリのドキュメントページなど、ブラウザ操作で再現できないものは手動で録画し、
+16 秒以内に切って `client/public/demos/<slug>.mp4` に置きます。ポスター画像 `<slug>.jpg`
+（960×600）も用意し、`Home.tsx` に同じ `demo` を書きます。`.demos-raw/` はコミットしません。
 
 ## 連絡先
 
