@@ -58,7 +58,88 @@ const BY_TESTS: { label: string; href: string; shot: Shot }[] = [
   },
 ];
 
+// 並び順は Cloudflare Web Analytics の「Visits → Paths」（直近7日）による。
+// 集計の条件と並べ替えの手順は docs/site-order.md を見る。
 const SITES: Entry[] = [
+  {
+    name: "応用アルゴリズム図鑑",
+    href: "https://tonbiattack.github.io/algo-patterns/",
+    meta: "tonbiattack.github.io/algo-patterns",
+    description:
+      "アルゴリズムの解法パターンを、入力→比較→更新→出力の流れで一手ずつ追える学習サイトです。実行トレースがコードの行と同期して再生され、ログイン不要でブラウザ内だけで動きます。",
+    shots: [
+      {
+        src: "/apps/algo-patterns-home.jpg",
+        alt: "解法図のトレースと、収録数が並ぶ応用アルゴリズム図鑑のトップ",
+        cap: "トップ",
+      },
+      {
+        src: "/apps/algo-patterns-lesson.jpg",
+        alt: "ダイクストラ法の更新の様子を一手ずつ図で示す教材ページ",
+        cap: "教材",
+      },
+      {
+        src: "/apps/algo-patterns-quiz.jpg",
+        alt: "解法の選択を問うクイズの画面",
+        cap: "クイズ",
+      },
+    ],
+  },
+  {
+    name: "Security Visualizer",
+    href: "https://tonbiattack.github.io/security-visualizer/",
+    meta: "tonbiattack.github.io/security-visualizer",
+    description:
+      "Webセキュリティの仕組みを、図解と模擬操作で確かめる教材サイトです。対策前と対策後を同じ条件で切り替えられ、21本の教材と23件のCWE付き逆引きを収録しています。",
+    demo: {
+      src: "/demos/security-visualizer.mp4",
+      poster: "/demos/security-visualizer.jpg",
+      width: 960,
+      height: 600,
+      label: "XSS の入力を試して出力の変化を見るまで",
+    },
+    shots: [
+      {
+        src: "/apps/security-visualizer-home.jpg",
+        alt: "教材の検索とカテゴリが並ぶSecurity Visualizerのトップ",
+        cap: "トップ",
+      },
+      {
+        src: "/apps/security-visualizer-lesson.jpg",
+        alt: "攻撃と対策を図で並べた教材ページ",
+        cap: "教材",
+      },
+      {
+        src: "/apps/security-visualizer-defense.jpg",
+        alt: "防御の設定を切り替える模擬操作の画面",
+        cap: "対策の切り替え",
+      },
+      {
+        src: "/apps/security-visualizer-findings.jpg",
+        alt: "CWEから逆引きで教材を探す一覧",
+        cap: "逆引き",
+      },
+    ],
+  },
+  {
+    name: "Brutal Filter",
+    href: "https://tonbiattack.github.io/brutal-filter/",
+    meta: "tonbiattack.github.io/brutal-filter",
+    description:
+      "希望条件に当てはまる人が日本に何人いるかを、公的統計から推計するWebアプリです。条件を動かしながら規模感を確かめられます。",
+    shots: [
+      {
+        src: "/apps/brutal-filter-desktop.jpg",
+        alt: "条件の指定と、該当する人数の推計が左右に並ぶBrutal Filterの画面",
+        cap: "PC",
+      },
+      {
+        src: "/apps/brutal-filter-mobile.jpg",
+        alt: "スマートフォン幅で条件と推計を縦に並べたBrutal Filterの画面",
+        cap: "スマートフォン",
+      },
+    ],
+  },
   {
     name: "Type Rush",
     href: "https://tonbiattack.github.io/type-rush/",
@@ -156,85 +237,6 @@ const SITES: Entry[] = [
       {
         src: "/apps/query-rush.jpg",
         alt: "出題カテゴリと1問あたりの制限時間を選ぶQuery Rushの開始画面",
-      },
-    ],
-  },
-  {
-    name: "Brutal Filter",
-    href: "https://tonbiattack.github.io/brutal-filter/",
-    meta: "tonbiattack.github.io/brutal-filter",
-    description:
-      "希望条件に当てはまる人が日本に何人いるかを、公的統計から推計するWebアプリです。条件を動かしながら規模感を確かめられます。",
-    shots: [
-      {
-        src: "/apps/brutal-filter-desktop.jpg",
-        alt: "条件の指定と、該当する人数の推計が左右に並ぶBrutal Filterの画面",
-        cap: "PC",
-      },
-      {
-        src: "/apps/brutal-filter-mobile.jpg",
-        alt: "スマートフォン幅で条件と推計を縦に並べたBrutal Filterの画面",
-        cap: "スマートフォン",
-      },
-    ],
-  },
-  {
-    name: "応用アルゴリズム図鑑",
-    href: "https://tonbiattack.github.io/algo-patterns/",
-    meta: "tonbiattack.github.io/algo-patterns",
-    description:
-      "アルゴリズムの解法パターンを、入力→比較→更新→出力の流れで一手ずつ追える学習サイトです。実行トレースがコードの行と同期して再生され、ログイン不要でブラウザ内だけで動きます。",
-    shots: [
-      {
-        src: "/apps/algo-patterns-home.jpg",
-        alt: "解法図のトレースと、収録数が並ぶ応用アルゴリズム図鑑のトップ",
-        cap: "トップ",
-      },
-      {
-        src: "/apps/algo-patterns-lesson.jpg",
-        alt: "ダイクストラ法の更新の様子を一手ずつ図で示す教材ページ",
-        cap: "教材",
-      },
-      {
-        src: "/apps/algo-patterns-quiz.jpg",
-        alt: "解法の選択を問うクイズの画面",
-        cap: "クイズ",
-      },
-    ],
-  },
-  {
-    name: "Security Visualizer",
-    href: "https://tonbiattack.github.io/security-visualizer/",
-    meta: "tonbiattack.github.io/security-visualizer",
-    description:
-      "Webセキュリティの仕組みを、図解と模擬操作で確かめる教材サイトです。対策前と対策後を同じ条件で切り替えられ、21本の教材と23件のCWE付き逆引きを収録しています。",
-    demo: {
-      src: "/demos/security-visualizer.mp4",
-      poster: "/demos/security-visualizer.jpg",
-      width: 960,
-      height: 600,
-      label: "XSS の入力を試して出力の変化を見るまで",
-    },
-    shots: [
-      {
-        src: "/apps/security-visualizer-home.jpg",
-        alt: "教材の検索とカテゴリが並ぶSecurity Visualizerのトップ",
-        cap: "トップ",
-      },
-      {
-        src: "/apps/security-visualizer-lesson.jpg",
-        alt: "攻撃と対策を図で並べた教材ページ",
-        cap: "教材",
-      },
-      {
-        src: "/apps/security-visualizer-defense.jpg",
-        alt: "防御の設定を切り替える模擬操作の画面",
-        cap: "対策の切り替え",
-      },
-      {
-        src: "/apps/security-visualizer-findings.jpg",
-        alt: "CWEから逆引きで教材を探す一覧",
-        cap: "逆引き",
       },
     ],
   },

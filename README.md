@@ -85,6 +85,10 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
 （「他のアプリを見る」）を持つ決まりです。追加・変更のルールと対象リポジトリの一覧は
 [`AGENTS.md`](AGENTS.md) にまとめています。
 
+「サイト」欄は、実際に入口として使われている順に見せるため、Cloudflare Web Analytics の
+訪問数で並べています。集計の条件と並べ替えの手順は [`docs/site-order.md`](docs/site-order.md)
+を見てください。
+
 ```ts
 // SITES / EXTENSIONS / OSS の要素
 {
