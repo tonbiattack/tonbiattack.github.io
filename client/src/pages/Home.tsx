@@ -253,6 +253,25 @@ const SITES: Entry[] = [
       },
     ],
   },
+  {
+    name: "Review Rush",
+    href: "https://tonbiattack.github.io/review-rush/",
+    meta: "tonbiattack.github.io/review-rush",
+    description:
+      "GitHub風の差分を読んで、欠陥・リスク・改善点を指摘するコードレビュー練習サイトです。練習モードと模擬試験があり、重大度・誤指摘・見落としを考慮して採点されます。",
+    shots: [
+      {
+        src: "/apps/review-rush-home.jpg",
+        alt: "言語・難易度・分類で問題を絞り込めるReview Rushの問題一覧画面",
+        cap: "問題一覧",
+      },
+      {
+        src: "/apps/review-rush-question.jpg",
+        alt: "差分と背景・要件が並ぶReview Rushの練習問題画面",
+        cap: "練習問題",
+      },
+    ],
+  },
 ];
 
 type Download = {
