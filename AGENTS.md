@@ -33,6 +33,7 @@
 | 応用アルゴリズム図鑑 | https://tonbiattack.github.io/algo-patterns/       | tonbiattack/algo-patterns       |
 | Security Visualizer  | https://tonbiattack.github.io/security-visualizer/ | tonbiattack/security-visualizer |
 | Local Memo Diff      | https://tonbiattack.github.io/local-memo-diff/     | tonbiattack/local-memo-diff     |
+| Review Rush          | https://tonbiattack.github.io/review-rush/         | tonbiattack/review-rush         |
 | Go by Tests          | https://tonbiattack.github.io/go-by-tests/         | tonbiattack/go-by-tests         |
 | Python by Tests      | https://tonbiattack.github.io/python-by-tests/     | tonbiattack/python-by-tests     |
 | Java by Tests        | https://tonbiattack.github.io/java-by-tests/       | tonbiattack/java-by-tests       |
