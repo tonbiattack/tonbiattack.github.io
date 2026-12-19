@@ -28,8 +28,8 @@
 配布物は GitHub Releases の URL を直接指定しています（`Home.tsx` の `APPS[].downloads`）。
 バージョンを上げたら、この URL と `note` のサイズ表記を更新してください。
 
-Microsoft Store で公開しているアプリは、Store のリンクを `downloads` の先頭に置き
-`primary: true` を付けます。GitHub Releases からの配布も併記し、どちらからでも入手できるようにします。
+Microsoft Store や Google Play で公開しているアプリは、ストアのリンクを `downloads` の先頭に
+置き `primary: true` を付けます。GitHub Releases からの配布も併記し、どちらからでも入手できるようにします。
 
 ## 構成
 
