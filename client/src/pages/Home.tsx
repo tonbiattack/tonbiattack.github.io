@@ -272,6 +272,25 @@ const SITES: Entry[] = [
       },
     ],
   },
+  {
+    name: "Rust Duel",
+    href: "https://tonbiattack.github.io/rust-duel/",
+    meta: "tonbiattack.github.io/rust-duel",
+    description:
+      "Rustのコンパイル挙動を短時間で予測する学習クイズです。短いコードがコンパイルできるか、失敗するならどのエラーかを当て、実際のrustcの診断と解説を日英で確認できます。",
+    shots: [
+      {
+        src: "/apps/rust-duel-home.jpg",
+        alt: "出題条件と進捗、表示と音の設定が並ぶRust Duelのタイトル画面",
+        cap: "タイトル",
+      },
+      {
+        src: "/apps/rust-duel-explanation.jpg",
+        alt: "コードの質問に答えたあと、正解・解説・rustcの診断が表示された画面",
+        cap: "解答と解説",
+      },
+    ],
+  },
 ];
 
 type Download = {
@@ -765,6 +784,27 @@ const OSS: Entry[] = [
       {
         label: "リリース一覧",
         href: "https://github.com/tonbiattack/multi-drive-copy/releases",
+        note: "過去のバージョン",
+      },
+    ],
+  },
+  {
+    name: "garmin-media-sync",
+    href: "https://github.com/tonbiattack/garmin-media-sync",
+    icon: "/apps/garmin-media-sync-icon.png",
+    meta: "C#・Windows・MIT",
+    description:
+      "Garmin Forerunner 165 Music向けのWindows用メディア管理アプリです。USB経由で端末の音声ファイルを転送・削除し、ポッドキャストをエピソード順に整理します。",
+    downloads: [
+      {
+        label: "ZIP をダウンロード",
+        href: "https://github.com/tonbiattack/garmin-media-sync/releases/download/v0.1.0/GarminMediaSync-v0.1.0-win-x64.zip",
+        note: "v0.1.0・63MB",
+        primary: true,
+      },
+      {
+        label: "リリース一覧",
+        href: "https://github.com/tonbiattack/garmin-media-sync/releases",
         note: "過去のバージョン",
       },
     ],

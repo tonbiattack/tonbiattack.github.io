@@ -38,6 +38,7 @@
 | Python by Tests      | https://tonbiattack.github.io/python-by-tests/     | tonbiattack/python-by-tests     |
 | Java by Tests        | https://tonbiattack.github.io/java-by-tests/       | tonbiattack/java-by-tests       |
 | TypeScript by Tests  | https://tonbiattack.github.io/typescript-by-tests/ | tonbiattack/typescript-by-tests |
+| Rust Duel            | https://tonbiattack.github.io/rust-duel/           | tonbiattack/rust-duel           |
 
 この表は「ポータルのサイト欄に掲載しているもの」だけです。デスクトップアプリの
 ドキュメントページなど、掲載していない公開物は対象外です。
