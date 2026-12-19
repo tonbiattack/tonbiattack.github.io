@@ -351,7 +351,7 @@ const APPS: App[] = [
     name: "Pictobi",
     href: "https://github.com/tonbiattack/fastest-picture-viewer",
     icon: "/apps/pictobi-icon.png",
-    platform: "Android",
+    platform: "Android・Google Play",
     description:
       "大量の画像をフォルダ単位で素早く閲覧するAndroid向けの画像ビューアです。起動・復帰・戻る操作で待たせないことを優先しています。",
     tall: [
@@ -378,10 +378,15 @@ const APPS: App[] = [
     ],
     downloads: [
       {
+        label: "Google Play で入手",
+        href: "https://play.google.com/store/apps/details?id=com.tonbiattack.fastestpictureviewer",
+        note: "自動更新",
+        primary: true,
+      },
+      {
         label: "APK をダウンロード",
         href: "https://github.com/tonbiattack/fastest-picture-viewer/releases/download/v0.7.0/Pictobi-0.7.0.apk",
         note: "v0.7.0・4.5MB",
-        primary: true,
       },
       {
         label: "リリース一覧",
