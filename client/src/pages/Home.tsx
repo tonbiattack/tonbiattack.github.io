@@ -874,6 +874,13 @@ const CONTRIBUTIONS: Entry[] = [
     description:
       "Museの承認カードを自動で許可するChrome拡張に、日本語UIと承認カードへの対応を追加しました。19ファイル・約950行の変更です。",
   },
+  {
+    name: "TokenTracker",
+    href: "https://github.com/xiufengsun/TokenTracker/pull/1308",
+    meta: "xiufengsun/TokenTracker・マージ済み",
+    description:
+      "AIコーディングツールの利用量を追跡するTokenTrackerのダッシュボードに、Command Codeの月次クレジット利用枠を追加しました。公式CLIと同じ計算方法で、利用量とリセット日時を表示します。",
+  },
 ];
 
 const WRITING = [
@@ -1216,7 +1223,7 @@ export default function Home() {
             </a>
             と
             <a href="https://github.com/xiufengsun/TokenTracker/pull/1307">
-              xiufengsun/TokenTracker
+              xiufengsun/TokenTracker#1307
             </a>
             にPRを提出しています（レビュー待ち）。
             <a href="https://github.com/search?q=author%3Atonbiattack+is%3Apr+is%3Amerged&type=pullrequests">
