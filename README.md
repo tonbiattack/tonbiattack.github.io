@@ -15,6 +15,7 @@
 | Chrome 拡張機能         | Arrow Button Mapper、GitHub Bulk Cloner、GitHub Repo Sorter、Web State Inspector                                                                     |
 | OSS・開発ツール         | DSH プラグイン、github-fork-issue、multi-drive-copy、agent-config-sync、link-watcher など                                                            |
 | OSSへのコントリビュート | 他リポジトリにマージされた PR（DSH プラグインなど）                                                                                                  |
+| 技術スタック            | 言語・フレームワーク・デスクトップ/モバイル・ツール/基盤                                                                                             |
 | 仕事の依頼              | メール・LinkedIn・Findy・GitHub への連絡先                                                                                                           |
 | 書いたもの              | Zenn、Qiita、GitHub のリポジトリ                                                                                                                     |
 

@@ -880,6 +880,31 @@ const WRITING = [
   },
 ];
 
+const STACK: { label: string; items: string[] }[] = [
+  {
+    label: "言語",
+    items: ["TypeScript", "JavaScript", "Go", "Python", "Java", "Rust", "C#", "Kotlin"],
+  },
+  {
+    label: "フロントエンド",
+    items: ["React", "Next.js", "Astro", "Vite", "Tailwind CSS"],
+  },
+  {
+    label: "デスクトップ・モバイル",
+    items: ["Tauri", "Wails", "Android（Jetpack Compose）", "WPF", "WinForms"],
+  },
+  {
+    label: "ツール・基盤",
+    items: [
+      "SQLite",
+      "GitHub Actions",
+      "GitHub Pages",
+      "Chrome 拡張機能（Manifest V3）",
+      "DSH プラグイン・MCP",
+    ],
+  },
+];
+
 const CONTACT = {
   email: "teni213638395636@gmail.com",
   note: "仕事の相談はメールが一番早いです。2営業日以内に返信します。",
@@ -1193,6 +1218,27 @@ export default function Home() {
               GitHubでマージ済みのPRを見る
             </a>
           </p>
+        </section>
+
+        <section aria-labelledby="stack-title">
+          <h2 id="stack-title">技術スタック</h2>
+          <p className="section-desc">
+            掲載しているサイトとアプリで使っている主な技術です。
+          </p>
+          <dl className="stack-list">
+            {STACK.map((group) => (
+              <div className="stack-group" key={group.label}>
+                <dt className="stack-label">{group.label}</dt>
+                <dd>
+                  <ul className="stack-items">
+                    {group.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         <section id="contact" aria-labelledby="contact-title">
