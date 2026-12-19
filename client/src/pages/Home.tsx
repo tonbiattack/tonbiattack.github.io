@@ -1144,6 +1144,10 @@ export default function Home() {
             <a href="https://github.com/Jensen-Yao/dsh-model-palette/pull/14">
               Jensen-Yao/dsh-model-palette
             </a>
+            と
+            <a href="https://github.com/xiufengsun/TokenTracker/pull/1307">
+              xiufengsun/TokenTracker
+            </a>
             にPRを提出しています（レビュー待ち）。
             <a href="https://github.com/search?q=author%3Atonbiattack+is%3Apr+is%3Amerged&type=pullrequests">
               GitHubでマージ済みのPRを見る
