@@ -49,19 +49,43 @@ describe("Home", () => {
       "Tools & infrastructure",
     ]);
     expect(screen.getByRole("link", { name: "日本語" })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("link", { name: "中文" })).toHaveAttribute("href", "/zh/");
     expect(screen.getByRole("link", { name: "Contact" })).toHaveAttribute(
       "href",
       "#contact",
     );
   });
 
-  it("links to the English page from the Japanese page", () => {
-    render(<Home />);
+  it("renders the Chinese page with a Chinese tech stack", () => {
+    render(<Home lang="zh" />);
+
+    const section = screen
+      .getByRole("heading", { level: 2, name: "技术栈" })
+      .closest("section");
+    expect(section).not.toBeNull();
+    if (!section) return;
+
+    const labels = Array.from(section.querySelectorAll("dt")).map(
+      (node) => node.textContent,
+    );
+    expect(labels).toEqual(["语言", "前端", "桌面与移动端", "工具与基础设施"]);
+    expect(screen.getByRole("link", { name: "日本語" })).toHaveAttribute("href", "/");
     expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/");
+    expect(screen.getByRole("link", { name: "工作委托" })).toHaveAttribute(
+      "href",
+      "#contact",
+    );
+    expect(screen.getByRole("heading", { level: 2, name: "工作委托" })).toBeDefined();
   });
 
-  it("keeps every entry fully described in both languages", () => {
-    for (const lang of ["ja", "en"] as const) {
+  it("links to the English and Chinese pages from the Japanese page", () => {
+    render(<Home />);
+    expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/");
+    expect(screen.getByRole("link", { name: "中文" })).toHaveAttribute("href", "/zh/");
+  });
+
+  it("keeps every entry fully described in all languages", () => {
+    for (const lang of ["ja", "en", "zh"] as const) {
       const c = getContent(lang);
       for (const entry of [...c.sites, ...c.oss, ...c.contributions]) {
         expect(entry.description.trim(), `${lang} ${entry.name}`).not.toBe("");

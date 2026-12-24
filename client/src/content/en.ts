@@ -1,11 +1,10 @@
 import type { HomeContent } from "./types";
 
 export const en: HomeContent = {
-  switch: {
-    lang: "ja",
-    label: "日本語",
-    href: "/",
-  },
+  switches: [
+    { lang: "ja", htmlLang: "ja", label: "日本語", href: "/" },
+    { lang: "zh", htmlLang: "zh-CN", label: "中文", href: "/zh/" },
+  ],
   demoLabels: {
     play: "Play demo",
     pause: "Pause demo",
