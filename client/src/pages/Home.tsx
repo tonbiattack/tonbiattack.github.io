@@ -1000,7 +1000,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
   return (
     <ul className="entry-list">
       {entries.map((entry) => (
-        <li className="entry" key={entry.name}>
+        <li className="entry" key={entry.href}>
           <a className="entry-link" href={entry.href} target="_blank" rel="noreferrer">
             {entry.icon ? (
               <img
@@ -1218,9 +1218,19 @@ export default function Home() {
             他者のリポジトリにマージされた変更です。直近はDeepSeek
             Harnessまわりのプラグインを中心に、不具合修正や日本語UIの改善を送っています。
           </p>
+          <img
+            className="contrib-graph"
+            src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-light.svg"
+            alt="マージ済みプルリクエストの追加・削除行数をリポジトリごとに示したグラフ"
+            loading="lazy"
+          />
           <EntryList entries={CONTRIBUTIONS} />
           <p className="section-foot">
             ほかに
+            <a href="https://github.com/geguanming/dsh-office-plugin/pull/3">
+              dsh-office-plugin
+            </a>
+            と
             <a href="https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack">
               barcia/garmin-mcp
             </a>
@@ -1228,10 +1238,17 @@ export default function Home() {
             <a href="https://github.com/Jensen-Yao/dsh-model-palette/pull/14">
               Jensen-Yao/dsh-model-palette
             </a>
+            と
+            <a href="https://github.com/shellgei/shellgei160/pull/82">
+              shellgei/shellgei160
+            </a>
             にPRを提出しています（レビュー待ち）。
             <a href="https://github.com/search?q=author%3Atonbiattack+is%3Apr+is%3Amerged&type=pullrequests">
               GitHubでマージ済みのPRを見る
             </a>
+            。プロフィールの
+            <a href="https://github.com/tonbiattack">github.com/tonbiattack</a>
+            にも、マージ済みPRの行数をグラフでまとめています。
           </p>
         </section>
 
