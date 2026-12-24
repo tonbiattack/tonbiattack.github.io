@@ -1,5 +1,6 @@
 import { ja } from "./ja";
 import { en } from "./en";
+import { zh } from "./zh";
 import type { HomeContent, Lang } from "./types";
 
 export type {
@@ -20,7 +21,7 @@ export type {
   WritingItem,
 } from "./types";
 
-export const content: Record<Lang, HomeContent> = { ja, en };
+export const content: Record<Lang, HomeContent> = { ja, en, zh };
 
 export function getContent(lang: Lang): HomeContent {
   return content[lang];

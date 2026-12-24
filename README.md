@@ -25,25 +25,27 @@
 載せないと決めたものと、まだ判断していないものは [`docs/portfolio-scope.md`](docs/portfolio-scope.md) に記録しています。
 掲載の追加は本人の指示があったときだけ行い、除外済みのものを一覧へ戻さないでください。
 
-配布物は GitHub Releases の URL を直接指定しています（`client/src/content/ja.ts` と `en.ts` の `apps[].downloads`）。
-バージョンを上げたら、この URL と `note` のサイズ表記を両言語で更新してください。
+配布物は GitHub Releases の URL を直接指定しています（`client/src/content/ja.ts`、`en.ts`、`zh.ts` の `apps[].downloads`）。
+バージョンを上げたら、この URL と `note` のサイズ表記を各言語で更新してください。
 
 Microsoft Store や Google Play で公開しているアプリは、ストアのリンクを `downloads` の先頭に
 置き `primary: true` を付けます。GitHub Releases からの配布も併記し、どちらからでも入手できるようにします。
 
-## 英語版
+## 英語版・中国語版
 
-日本語版は `/`、英語版は `/en/` にあります。ヘッダーの言語リンクで切り替えられます。
-表示文言と掲載内容は `client/src/content/ja.ts`（日本語）と `client/src/content/en.ts`（英語）に
-分けて管理し、`client/src/pages/Home.tsx` は受け取った言語の内容を描画するだけにしています。
-内容を追加・修正するときは両方のファイルを更新してください（同じ `HomeContent` 型で守られています）。
+日本語版は `/`、英語版は `/en/`、中国語版（簡体字）は `/zh/` にあります。ヘッダーの言語リンクで切り替えられます。
+表示文言と掲載内容は `client/src/content/ja.ts`（日本語）、`client/src/content/en.ts`（英語）、
+`client/src/content/zh.ts`（中国語）に分けて管理し、`client/src/pages/Home.tsx` は受け取った言語の内容を描画するだけにしています。
+内容を追加・修正するときはすべてのファイルを更新してください（同じ `HomeContent` 型で守られています）。
 
-ビルドは `client/index.html` と `client/en/index.html` の 2 エントリを `vite.config.ts` で指定し、
-それぞれ `/index.html` と `/en/index.html` を出力します。`hreflang` の代替リンクは各 HTML に書いています。
+ビルドは `client/index.html`・`client/en/index.html`・`client/zh/index.html` の 3 エントリを
+`vite.config.ts` で指定し、それぞれ `/index.html`・`/en/index.html`・`/zh/index.html` を出力します。
+`hreflang` の代替リンクは各 HTML に書いています。
 
-英語の文章は日本語の直訳ではなく、海外の読者に伝わる表現にしています。固有名詞（アプリ名・
+英語・中国語の文章は日本語の直訳ではなく、それぞれの読者に伝わる表現にしています。固有名詞（アプリ名・
 サービス名）はそのまま英字表記を使い、日本語のアプリ名「応用アルゴリズム図鑑」は英語ページで
-`Algo Atlas` と呼んでいます。
+`Algo Atlas`、中国語ページで「算法图鉴」と呼んでいます。中国語版の UI 文言は `/zh/` に限定し、
+中国語ページから日本語版・英語版への切り替えリンクを置いています。
 
 ## 構成
 
@@ -52,10 +54,12 @@ client/
   index.html        日本語ページの HTML シェル（メタ情報・favicon）
   en/
     index.html      英語ページの HTML シェル
+  zh/
+    index.html      中国語（簡体字）ページの HTML シェル
   public/
     mark.png        ヘッダーのロゴ（透過 PNG）
     favicon.png     ファビコン
-    404.html        GitHub Pages 用の 404 ページ（日英併記）
+    404.html        GitHub Pages 用の 404 ページ（日英中併記）
     apps/           アプリ・拡張機能のアイコンとスクリーンショット
   src/
     main.tsx        エントリポイント
@@ -65,6 +69,7 @@ client/
       types.ts      掲載内容の型
       ja.ts         日本語の掲載内容
       en.ts         英語の掲載内容
+      zh.ts         中国語の掲載内容
       index.ts      言語ごとの内容の読み出し
     components/
       DemoVideo.tsx 操作デモの再生
@@ -99,10 +104,10 @@ CSS だけで組んでいます。`main` へのプッシュと Pull Request で�
 
 ## リンクの追加・修正
 
-掲載内容は `client/src/content/ja.ts` と `en.ts` の配列で管理しています。サイトを追加するときは
+掲載内容は `client/src/content/ja.ts`、`en.ts`、`zh.ts` の配列で管理しています。サイトを追加するときは
 `sites`、アプリは `apps`、Chrome 拡張機能は `extensions`、OSS は `oss`、コントリビュートは
 `contributions` に 1 件追加してください。`byTests` と `writing` も同じファイルに直接書いています。
-日本語と英語の両方を更新します。
+すべての言語を更新します。
 
 追加してよいかの判断は [`docs/portfolio-scope.md`](docs/portfolio-scope.md) を見てください。
 「載せないと決めたもの」が載っているので、そこにあるものを再度追加しないでください。
@@ -183,7 +188,7 @@ FFmpeg と ffprobe が PATH に必要です。ブラウザは Playwright の Chr
 
 ## 連絡先
 
-仕事の依頼用の連絡先は `client/src/content/ja.ts` と `en.ts` の `contact` に書いています。
+仕事の依頼用の連絡先は `client/src/content/ja.ts`、`en.ts`、`zh.ts` の `contact` に書いています。
 メールアドレスを変えるときは、同じファイル内のフッターの `mailto:` も合わせて更新してください。
 
 `downloads` のうち `primary: true` を付けた 1 件だけが塗りつぶしのボタンになります。
@@ -201,7 +206,7 @@ FFmpeg と ffprobe が PATH に必要です。ブラウザは Playwright の Chr
 画像を `/mark.png` のようなルート絶対パスで参照しているため、ユーザーページ
 （`tonbiattack.github.io`）でのルート配信を前提にしています。プロジェクトページなど
 サブパスで配信する場合は `vite.config.ts` に `base` を追加し、`client/index.html`・
-`client/en/index.html` と内容ファイルのパスを合わせて変更してください。
+`client/en/index.html`・`client/zh/index.html` と内容ファイルのパスを合わせて変更してください。
 
 ## ライセンス
 

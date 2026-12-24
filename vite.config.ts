@@ -17,6 +17,7 @@ export default defineConfig({
       input: {
         main: path.resolve(import.meta.dirname, "client/index.html"),
         en: path.resolve(import.meta.dirname, "client/en/index.html"),
+        zh: path.resolve(import.meta.dirname, "client/zh/index.html"),
       },
     },
   },

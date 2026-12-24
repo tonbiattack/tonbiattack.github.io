@@ -4,7 +4,10 @@ import { getContent, type Lang } from "./content";
 
 function detectLang(): Lang {
   if (typeof window === "undefined") return "ja";
-  return window.location.pathname.startsWith("/en/") ? "en" : "ja";
+  const path = window.location.pathname;
+  if (path.startsWith("/en/")) return "en";
+  if (path.startsWith("/zh/")) return "zh";
+  return "ja";
 }
 
 export default function App({ lang = detectLang() }: { lang?: Lang }) {

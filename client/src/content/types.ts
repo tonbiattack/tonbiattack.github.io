@@ -1,4 +1,4 @@
-export type Lang = "ja" | "en";
+export type Lang = "ja" | "en" | "zh";
 
 export type Demo = {
   /** MP4 path under `client/public`, for example `/demos/type-rush.mp4`. */
@@ -64,6 +64,8 @@ export type Contact = { email: string; note: string };
 
 export type SwitchLink = {
   lang: Lang;
+  /** Value for the HTML `lang` attribute, for example `zh-CN`. */
+  htmlLang: string;
   label: string;
   href: string;
 };
@@ -80,7 +82,7 @@ export type DemoLabels = {
 export type FootPart = { text: string } | { link: { href: string; label: string } };
 
 export type HomeContent = {
-  switch: SwitchLink;
+  switches: SwitchLink[];
   demoLabels: DemoLabels;
   skipLink: string;
   navLabel: string;

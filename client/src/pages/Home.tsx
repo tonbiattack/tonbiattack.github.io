@@ -240,9 +240,16 @@ export default function Home({ lang = "ja" }: { lang?: Lang }) {
               GitHub
               <Arrow />
             </a>
-            <a className="header-link" href={c.switch.href} lang={c.switch.lang}>
-              {c.switch.label}
-            </a>
+            {c.switches.map((link) => (
+              <a
+                key={link.lang}
+                className="header-link"
+                href={link.href}
+                lang={link.htmlLang}
+              >
+                {link.label}
+              </a>
+            ))}
           </nav>
         </div>
       </header>
