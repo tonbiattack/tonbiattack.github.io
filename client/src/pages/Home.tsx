@@ -713,6 +713,13 @@ const EXTENSIONS: Extension[] = [
 
 const OSS: Entry[] = [
   {
+    name: "dsh-whisper-voice",
+    href: "https://github.com/tonbiattack/dsh-whisper-voice",
+    meta: "DeepSeek Harness プラグイン・MIT",
+    description:
+      "DeepSeek Harnessの標準マイクUIをそのまま使い、音声認識をローカルのWhisper large-v3-turboに置き換えるプラグインです。日本語と英語が混在する技術用語の認識を改善するためのプロンプトを備え、外部音声認識APIやAPIキーを必要としません。PC上の認識はローカル処理で、リモートWeb UIから使うときは録音がDSHホストへ送られます。",
+  },
+  {
     name: "dsh-workspace-project-labels",
     href: "https://github.com/tonbiattack/dsh-workspace-project-labels",
     meta: "DeepSeek Harness プラグイン・MIT",
