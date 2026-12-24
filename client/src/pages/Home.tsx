@@ -881,6 +881,13 @@ const CONTRIBUTIONS: Entry[] = [
     description:
       "AIコーディングツールの利用量を追跡するTokenTrackerのダッシュボードに、Command Codeの月次クレジット利用枠を追加しました。公式CLIと同じ計算方法で、利用量とリセット日時を表示します。",
   },
+  {
+    name: "TokenTracker",
+    href: "https://github.com/xiufengsun/TokenTracker/pull/1307",
+    meta: "xiufengsun/TokenTracker・マージ済み",
+    description:
+      "TokenTrackerのLimits画面に、OpenKodoのローリング5時間・7日・月次のクレジット利用枠を追加しました。APIキーの解決順、ドル建て表示、macOSアプリ側の表示まで含めて31ファイル・約1,400行の変更です。",
+  },
 ];
 
 const WRITING = [
@@ -1220,10 +1227,6 @@ export default function Home() {
             と
             <a href="https://github.com/Jensen-Yao/dsh-model-palette/pull/14">
               Jensen-Yao/dsh-model-palette
-            </a>
-            と
-            <a href="https://github.com/xiufengsun/TokenTracker/pull/1307">
-              xiufengsun/TokenTracker#1307
             </a>
             にPRを提出しています（レビュー待ち）。
             <a href="https://github.com/search?q=author%3Atonbiattack+is%3Apr+is%3Amerged&type=pullrequests">
