@@ -89,4 +89,25 @@ describe("DemoVideo", () => {
     fireEvent.pointerLeave(video);
     expect(HTMLMediaElement.prototype.pause).toHaveBeenCalledTimes(1);
   });
+
+  it("uses the supplied labels for the button and the duration", () => {
+    render(
+      <DemoVideo
+        demo={demo}
+        labels={{
+          play: "Play demo",
+          pause: "Pause demo",
+          playShort: "Play",
+          pauseShort: "Pause",
+          duration: (seconds) => ` (${seconds}s)`,
+        }}
+      />,
+    );
+    expect(screen.getByRole("button", { name: "Play demo (14s)" })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Play demo (14s)" }));
+    expect(screen.getByRole("button", { name: "Pause demo" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+  });
 });
