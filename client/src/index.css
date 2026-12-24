@@ -208,6 +208,13 @@ h2 {
   text-decoration-color: currentColor;
 }
 
+.contrib-graph {
+  display: block;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 0 1.5rem;
+}
+
 /* Tech stack */
 
 .stack-list {
