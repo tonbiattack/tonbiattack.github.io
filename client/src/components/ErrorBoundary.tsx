@@ -1,7 +1,20 @@
 import { Component, type ReactNode } from "react";
 
+interface Labels {
+  title: string;
+  body: string;
+  reload: string;
+}
+
+const JA_LABELS: Labels = {
+  title: "ページを表示できませんでした",
+  body: "読み込み中にエラーが発生しました。再読み込みしてください。",
+  reload: "再読み込み",
+};
+
 interface Props {
   children: ReactNode;
+  labels?: Labels;
 }
 
 interface State {
@@ -21,13 +34,14 @@ class ErrorBoundary extends Component<Props, State> {
 
   render() {
     if (this.state.hasError) {
+      const labels = this.props.labels ?? JA_LABELS;
       return (
         <div className="error-panel">
-          <h1>ページを表示できませんでした</h1>
-          <p>読み込み中にエラーが発生しました。再読み込みしてください。</p>
+          <h1>{labels.title}</h1>
+          <p>{labels.body}</p>
           <pre>{this.state.error?.message}</pre>
           <button type="button" onClick={() => window.location.reload()}>
-            再読み込み
+            {labels.reload}
           </button>
         </div>
       );

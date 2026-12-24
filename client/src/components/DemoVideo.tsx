@@ -1,18 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { Demo, DemoLabels } from "@/content/types";
+import { ja } from "@/content/ja";
 
-export type Demo = {
-  /** MP4 path under `client/public`, for example `/demos/type-rush.mp4`. */
-  src: string;
-  /** Poster image shown before playback. */
-  poster: string;
-  /** Rendered size in pixels; keeps the layout stable before metadata arrives. */
-  width: number;
-  height: number;
-  /** One line describing what the clip shows. */
-  label: string;
-  /** Length in seconds, used in the play button label. */
-  duration?: number;
-};
+export type { Demo };
+
+const DEFAULT_LABELS: DemoLabels = ja.demoLabels;
 
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 const HOVER = "(hover: hover) and (pointer: fine)";
@@ -31,7 +23,13 @@ function media(query: string, fallback: boolean) {
  * use the visible button. Playback stops when the clip leaves the viewport, and
  * a reduced-motion preference keeps the poster until the button is pressed.
  */
-export function DemoVideo({ demo }: { demo?: Demo }) {
+export function DemoVideo({
+  demo,
+  labels = DEFAULT_LABELS,
+}: {
+  demo?: Demo;
+  labels?: DemoLabels;
+}) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [loaded, setLoaded] = useState(false);
@@ -92,7 +90,7 @@ export function DemoVideo({ demo }: { demo?: Demo }) {
 
   if (!demo) return null;
 
-  const duration = demo.duration ? `（${demo.duration}秒）` : "";
+  const duration = demo.duration ? labels.duration(demo.duration) : "";
 
   return (
     <figure className="demo">
@@ -123,11 +121,11 @@ export function DemoVideo({ demo }: { demo?: Demo }) {
         <button
           type="button"
           className="demo-toggle"
-          aria-label={playing ? "デモを一時停止" : `デモを再生${duration}`}
+          aria-label={playing ? labels.pause : `${labels.play}${duration}`}
           aria-pressed={playing}
           onClick={toggle}
         >
-          <span aria-hidden="true">{playing ? "一時停止" : "再生"}</span>
+          <span aria-hidden="true">{playing ? labels.pauseShort : labels.playShort}</span>
         </button>
       </div>
       <figcaption>{demo.label}</figcaption>
