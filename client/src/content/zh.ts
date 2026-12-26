@@ -57,6 +57,13 @@ export const zh: HomeContent = {
         label: "shellgei/shellgei160",
       },
     },
+    { text: " 和 " },
+    {
+      link: {
+        href: "https://github.com/xiufengsun/TokenTracker/pulls?q=is%3Apr+author%3Atonbiattack",
+        label: "xiufengsun/TokenTracker",
+      },
+    },
     { text: " 提交了拉取请求（等待审核）。" },
     {
       link: {

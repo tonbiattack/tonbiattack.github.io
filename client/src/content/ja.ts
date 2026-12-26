@@ -59,6 +59,13 @@ export const ja: HomeContent = {
         label: "shellgei/shellgei160",
       },
     },
+    { text: "と" },
+    {
+      link: {
+        href: "https://github.com/xiufengsun/TokenTracker/pulls?q=is%3Apr+author%3Atonbiattack",
+        label: "xiufengsun/TokenTracker",
+      },
+    },
     { text: "にPRを提出しています（レビュー待ち）。" },
     {
       link: {
