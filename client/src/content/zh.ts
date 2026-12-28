@@ -26,7 +26,7 @@ export const zh: HomeContent = {
   ossDesc: "从日常使用的小工具到面向 AI 代理的扩展，全部公开源代码。",
   contributionsTitle: "开源贡献",
   contributionsDesc:
-    "已合并到他人仓库的改动。最近主要向 DeepSeek Harness 相关的插件提交缺陷修复和日语 UI 改进。",
+    "已合并到他人仓库的改动，也包括在 Issue 中报告并得到维护者确认的缺陷原因调查。最近主要向 DeepSeek Harness 相关的插件提交缺陷修复和日语 UI 改进。",
   contributionsGraphAlt: "按仓库统计已合并拉取请求的新增与删除行数的图表",
   contributionsFoot: [
     { text: "此外，我还向 " },
@@ -888,6 +888,13 @@ export const zh: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "dsh-mobile",
+      href: "https://github.com/saya-ch/dsh-mobile/issues/535",
+      meta: "saya-ch/dsh-mobile · Issue #535 原因调查",
+      description:
+        "对比 PC、移动端专用界面和 stock 界面三种画面，调查 ACP 会话未在移动端显示的问题。原因是 DSH 的工作区分组折叠以及 ACP 会话未关联工作区，而非 dsh-mobile 的同步问题。维护者已独立确认，并将报告者列入致谢。",
+    },
     {
       name: "dsh-auto-continue",
       href: "https://github.com/HsiangNianian/dsh-auto-continue/pull/98",
