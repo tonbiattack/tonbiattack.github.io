@@ -27,7 +27,7 @@ export const en: HomeContent = {
     "From small everyday tools to extensions for AI agents, the source code is open for everything listed here.",
   contributionsTitle: "Open-source contributions",
   contributionsDesc:
-    "Changes merged into other people's repositories. Most recently I have been sending bug fixes and Japanese UI improvements to plugins around DeepSeek Harness.",
+    "Changes merged into other people's repositories, including bug investigations reported in issues and confirmed by maintainers. Most recently I have been sending bug fixes and Japanese UI improvements to plugins around DeepSeek Harness.",
   contributionsGraphAlt:
     "Graph of added and removed lines from merged pull requests, grouped by repository",
   contributionsFoot: [
@@ -892,6 +892,13 @@ export const en: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "dsh-mobile",
+      href: "https://github.com/saya-ch/dsh-mobile/issues/535",
+      meta: "saya-ch/dsh-mobile · Issue #535 investigation",
+      description:
+        "Investigated why ACP sessions were not shown on mobile by comparing three views: PC, the mobile-only screen, and the stock screen. The cause was not a dsh-mobile sync bug, but DSH's workspace grouping/collapse and ACP sessions not being attached to a workspace. The maintainer independently confirmed the findings and credited the report.",
+    },
     {
       name: "dsh-auto-continue",
       href: "https://github.com/HsiangNianian/dsh-auto-continue/pull/98",

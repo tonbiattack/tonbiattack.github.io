@@ -27,7 +27,7 @@ export const ja: HomeContent = {
     "日常的に使う小さなツールからAIエージェント向けの拡張まで、ソースコードごと公開しています。",
   contributionsTitle: "OSSへのコントリビュート",
   contributionsDesc:
-    "他者のリポジトリにマージされた変更です。直近はDeepSeek Harnessまわりのプラグインを中心に、不具合修正や日本語UIの改善を送っています。",
+    "他者のリポジトリにマージされた変更です。不具合の原因調査をIssueで報告し、メンテナーに確認されたものも含みます。直近はDeepSeek Harnessまわりのプラグインを中心に、不具合修正や日本語UIの改善を送っています。",
   contributionsGraphAlt:
     "マージ済みプルリクエストの追加・削除行数をリポジトリごとに示したグラフ",
   contributionsFoot: [
@@ -894,6 +894,13 @@ export const ja: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "dsh-mobile",
+      href: "https://github.com/saya-ch/dsh-mobile/issues/535",
+      meta: "saya-ch/dsh-mobile・Issue #535 原因調査",
+      description:
+        "ACPセッションがモバイルに表示されない問題を、PC・モバイル専用画面・stock画面の3画面で比較して調査しました。原因はdsh-mobileの同期不具合ではなく、DSHのワークスペース折り畳みとACPセッションがワークスペースに紐付かないことでした。メンテナーが独立確認し、報告者としてクレジットされています。",
+    },
     {
       name: "dsh-auto-continue",
       href: "https://github.com/HsiangNianian/dsh-auto-continue/pull/98",
