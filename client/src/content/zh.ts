@@ -659,6 +659,28 @@ export const zh: HomeContent = {
         },
       ],
     },
+    {
+      name: "Nightshift",
+      href: "https://github.com/tonbiattack/nightshift",
+      icon: "/apps/nightshift-icon.png",
+      platform: "Windows",
+      description:
+        "让长时间运行的 AI 智能体或批处理任务继续工作，同时让显示器在 10 秒后关闭、早上恢复原电源设置的 Windows 托盘应用。夜间模式下操作时保持亮屏，停止输入后再次熄屏。",
+      tall: [],
+      downloads: [
+        {
+          label: "下载 ZIP",
+          href: "https://github.com/tonbiattack/nightshift/releases/download/v0.1.0/nightshift-win-x64.zip",
+          note: "v0.1.0 · 80.4MB",
+          primary: true,
+        },
+        {
+          label: "发布列表",
+          href: "https://github.com/tonbiattack/nightshift/releases",
+          note: "旧版本",
+        },
+      ],
+    },
   ],
   extensions: [
     {
