@@ -662,6 +662,28 @@ export const en: HomeContent = {
         },
       ],
     },
+    {
+      name: "Nightshift",
+      href: "https://github.com/tonbiattack/nightshift",
+      icon: "/apps/nightshift-icon.png",
+      platform: "Windows",
+      description:
+        "A Windows tray app that keeps long-running AI agents and batch jobs alive overnight while turning the display off after 10 seconds, then restores your original power plan in the morning. In night mode the display stays on while you are working and turns off again when input stops.",
+      tall: [],
+      downloads: [
+        {
+          label: "Download ZIP",
+          href: "https://github.com/tonbiattack/nightshift/releases/download/v0.1.0/nightshift-win-x64.zip",
+          note: "v0.1.0 · 80.4 MB",
+          primary: true,
+        },
+        {
+          label: "All releases",
+          href: "https://github.com/tonbiattack/nightshift/releases",
+          note: "Older versions",
+        },
+      ],
+    },
   ],
   extensions: [
     {

@@ -664,6 +664,28 @@ export const ja: HomeContent = {
         },
       ],
     },
+    {
+      name: "Nightshift",
+      href: "https://github.com/tonbiattack/nightshift",
+      icon: "/apps/nightshift-icon.png",
+      platform: "Windows",
+      description:
+        "長時間動くAIエージェントやバッチ処理を稼働させたまま、ディスプレイだけを10秒で消灯し、朝に元の電源設定へ戻すWindows用トレイアプリです。夜間モード中は操作中だけ画面を点け、入力が止まると再び消灯します。",
+      tall: [],
+      downloads: [
+        {
+          label: "ZIP をダウンロード",
+          href: "https://github.com/tonbiattack/nightshift/releases/download/v0.1.0/nightshift-win-x64.zip",
+          note: "v0.1.0・80.4MB",
+          primary: true,
+        },
+        {
+          label: "リリース一覧",
+          href: "https://github.com/tonbiattack/nightshift/releases",
+          note: "過去のバージョン",
+        },
+      ],
+    },
   ],
   extensions: [
     {
