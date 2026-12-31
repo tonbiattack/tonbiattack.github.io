@@ -66,6 +66,13 @@ export const ja: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
+    { text: "、" },
+    {
+      link: {
+        href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
+        label: "cyberjunky/python-garminconnect",
+      },
+    },
     { text: "にPRを提出しています（レビュー待ち）。" },
     {
       link: {
