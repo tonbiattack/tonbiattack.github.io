@@ -64,6 +64,13 @@ export const zh: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
+    { text: "、" },
+    {
+      link: {
+        href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
+        label: "cyberjunky/python-garminconnect",
+      },
+    },
     { text: " 提交了拉取请求（等待审核）。" },
     {
       link: {
