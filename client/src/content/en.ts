@@ -66,13 +66,6 @@ export const en: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
-    { text: ", " },
-    {
-      link: {
-        href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
-        label: "cyberjunky/python-garminconnect",
-      },
-    },
     { text: " (awaiting review). " },
     {
       link: {
@@ -921,6 +914,13 @@ export const en: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "python-garminconnect",
+      href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
+      meta: "cyberjunky/python-garminconnect · merged",
+      description:
+        "Fixed Garmin adaptive plan (Garmin Coach) workouts being unavailable through the library. Added a method that extracts Coach workouts from the GraphQL schedule summaries and one that fetches a Coach workout by UUID.",
+    },
     {
       name: "dsh-mobile",
       href: "https://github.com/saya-ch/dsh-mobile/issues/535",
