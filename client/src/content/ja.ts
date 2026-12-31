@@ -66,13 +66,6 @@ export const ja: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
-    { text: "、" },
-    {
-      link: {
-        href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
-        label: "cyberjunky/python-garminconnect",
-      },
-    },
     { text: "にPRを提出しています（レビュー待ち）。" },
     {
       link: {
@@ -923,6 +916,13 @@ export const ja: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "python-garminconnect",
+      href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
+      meta: "cyberjunky/python-garminconnect・マージ済み",
+      description:
+        "Garminのアダプティブプラン（Garmin Coach）のワークアウトが取得できない問題を修正しました。既存の予定ワークアウト取得では返らないCoachワークアウトを、GraphQLのスケジュール要約から抽出するメソッドと、UUIDで詳細を取得するメソッドを追加しています。",
+    },
     {
       name: "dsh-mobile",
       href: "https://github.com/saya-ch/dsh-mobile/issues/535",

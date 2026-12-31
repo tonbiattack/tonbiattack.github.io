@@ -64,13 +64,6 @@ export const zh: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
-    { text: "、" },
-    {
-      link: {
-        href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
-        label: "cyberjunky/python-garminconnect",
-      },
-    },
     { text: " 提交了拉取请求（等待审核）。" },
     {
       link: {
@@ -917,6 +910,13 @@ export const zh: HomeContent = {
     },
   ],
   contributions: [
+    {
+      name: "python-garminconnect",
+      href: "https://github.com/cyberjunky/python-garminconnect/pull/535",
+      meta: "cyberjunky/python-garminconnect · 已合并",
+      description:
+        "修复了 Garmin 自适应计划（Garmin Coach）训练无法通过该库获取的问题。新增了从 GraphQL 日程摘要中提取 Coach 训练的方法，以及按 UUID 获取 Coach 训练详情的方法。",
+    },
     {
       name: "dsh-mobile",
       href: "https://github.com/saya-ch/dsh-mobile/issues/535",
