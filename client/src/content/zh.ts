@@ -64,6 +64,13 @@ export const zh: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
+    { text: "和" },
+    {
+      link: {
+        href: "https://github.com/jackwener/OpenCLI/pull/3168",
+        label: "jackwener/OpenCLI",
+      },
+    },
     { text: " 提交了拉取请求（等待审核）。" },
     {
       link: {
