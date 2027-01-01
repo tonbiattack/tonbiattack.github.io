@@ -66,6 +66,13 @@ export const en: HomeContent = {
         label: "xiufengsun/TokenTracker",
       },
     },
+    { text: " and " },
+    {
+      link: {
+        href: "https://github.com/jackwener/OpenCLI/pull/3168",
+        label: "jackwener/OpenCLI",
+      },
+    },
     { text: " (awaiting review). " },
     {
       link: {
