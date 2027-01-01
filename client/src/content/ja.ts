@@ -69,6 +69,13 @@ export const ja: HomeContent = {
     { text: "と" },
     {
       link: {
+        href: "https://github.com/Ling0727-ai/dsh-plugin-rtk-hooks/pull/1",
+        label: "Ling0727-ai/dsh-plugin-rtk-hooks",
+      },
+    },
+    { text: "と" },
+    {
+      link: {
         href: "https://github.com/jackwener/OpenCLI/pull/3168",
         label: "jackwener/OpenCLI",
       },
